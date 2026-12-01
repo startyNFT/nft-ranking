@@ -6,7 +6,7 @@ Automated weekly top volume NFT collections on Stargaze (Cosmos Hub).
 
 The `images/` folder contains NFT images from the top collections each week.
 
-**Current Week:** Nov 17 - Nov 23
+**Current Week:** Nov 24 - Nov 30
 
 ---
 
